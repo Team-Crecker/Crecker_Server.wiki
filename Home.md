@@ -1,6 +1,4 @@
-# Crecker Server 
-
-### API 명세서
+# Crecker Server API Sheet
 
 **BASE URL : 52.78.120.232:3000**
 
