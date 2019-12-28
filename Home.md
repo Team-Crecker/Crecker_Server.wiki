@@ -1,8 +1,8 @@
-Crecker Server 
+# Crecker Server 
 
-API 명세서
+### API 명세서
 
-BASE URL : 52.78.120.232:3000
+**BASE URL : 52.78.120.232:3000**
 
 - Auth
   - [로그인](로그인)
