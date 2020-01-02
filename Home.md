@@ -1,6 +1,6 @@
 # Crecker Server API Sheet
 
-**BASE URL : 52.78.120.232:3000**
+**BASE URL : 54.180.197.215:3000/api**
 
 - Auth
   - [로그인](로그인)
